@@ -1,6 +1,8 @@
 
 <img src="https://github.com/user-attachments/assets/1b1d8aa5-0ff6-4c0a-bb1a-97ce18e256ff" alt="blocks" width="200">
 
+<img src="https://github.com/user-attachments/assets/89d52f9c-96e8-48ab-8459-b239e35457fb" alt="blocks" width="200">
+
 ![Controller](https://github.com/user-attachments/assets/f1a4aa6e-17d2-43e7-a7ca-a7d0c0fb5bf5)
 
 ![success-kid-child-computer-icons-fist-pumping-thumbnail](https://github.com/user-attachments/assets/89d52f9c-96e8-48ab-8459-b239e35457fb)
