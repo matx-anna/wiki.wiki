@@ -6,7 +6,7 @@
 
 - [Controller](https://github.com/MatX-inc/matx/blob/main/architecture/controller.md)
 
-[![Controller Diagram](https://drive.google.com/file/d/1xOnd8KOLcM2v12N2FD76KiYC5rjRIVFi/view?usp=sharing)](https://docs.google.com/drawings/d/1qOZWQO8GrcEw6QUzAy24zXU_8u_-A-8hxdHHWj1Qk9c/edit)
+[![Controller Diagram](https://drive.google.com/file/d/17Fh9YBa97GhGLaZr8XOByGcKoYQrH9L6/view?usp=sharing)](https://docs.google.com/drawings/d/1qOZWQO8GrcEw6QUzAy24zXU_8u_-A-8hxdHHWj1Qk9c/edit)
 
 <!--
 [![Controller Diagram](https://docs.google.com/drawings/d/1qOZWQO8GrcEw6QUzAy24zXU_8u_-A-8hxdHHWj1Qk9c)](https://docs.google.com/drawings/d/1qOZWQO8GrcEw6QUzAy24zXU_8u_-A-8hxdHHWj1Qk9c/edit)
